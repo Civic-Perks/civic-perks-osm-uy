@@ -1,0 +1,64 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "UY",
+  "name": "Uruguay"
+ },
+ "at": "2026-12-07T01:25:23Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 41953,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 12122,
+   "bytes": 899759,
+   "south": -35.5131,
+   "north": -34.8806
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 12371,
+   "bytes": 899765,
+   "south": -34.8807,
+   "north": -34.7873
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 12232,
+   "bytes": 899777,
+   "south": -34.7874,
+   "north": -32.5436
+  },
+  {
+   "file": "places/part-0004.json",
+   "count": 5228,
+   "bytes": 383150,
+   "south": -32.5432,
+   "north": -27.0838
+  }
+ ],
+ "bytes": 3082451,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "count": 2663,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 2663,
+    "bytes": 203631,
+    "south": -35.1984,
+    "north": -30.0845
+   }
+  ],
+  "bytes": 203631,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+ },
+ "repository": "civic-perks-osm-uy",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 5458
+}
